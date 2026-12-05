@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03070C,50:091724,100:16445D&height=210&section=header&text=Binamra%20Sapkota&fontSize=46&fontColor=67DDF5&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%20Web%20Developer%20%7C%20Chitwan%2C%20Nepal&descSize=17&descColor=C5D8E5&descAlignY=60&animation=fadeIn" width="100%" alt="Binamra Sapkota Header Banner" />
+<img src="https://cdn-icons-png.flaticon.com/256/9485/9485811.png" width="100%" alt="Binamra Sapkota Header Banner" />
 
 <!-- Animated Typing Tagline -->
-<a href="https://binamra-sapkota.vercel.app">
+<a href="https://binamrasapkota.com.np">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=BINAMRA.GD+%E2%80%94+Game+%26+Web+Developer;Building+2D+%26+3D+Worlds+with+Godot+Engine;Crafting+Fast%2C+Modern+Web+Apps+with+Next.js;Code+is+my+tool%2C+creativity+is+my+weapon." alt="Typing SVG" />
 </a>
 
