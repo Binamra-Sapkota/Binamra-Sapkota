@@ -114,32 +114,13 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 ---
 
-## `05 //` GitHub Analytics
+## `05 //` Let's Connect
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Binamra-Sapkota&show_icons=true&hide_border=true&bg_color=03070C&title_color=38BDF8&icon_color=67DDF5&text_color=C5D8E5&ring_color=38BDF8" alt="Binamra Sapkota GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Binamra-Sapkota&layout=compact&hide_border=true&bg_color=03070C&title_color=38BDF8&text_color=C5D8E5" alt="Top Languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=Binamra-Sapkota&hide_border=true&background=03070C&stroke=16445D&ring=38BDF8&fire=67DDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=67DDF5&dates=7893A5" alt="GitHub Streak Stats" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Binamra-Sapkota&bg_color=03070C&color=67DDF5&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="95%" alt="GitHub Contribution Graph" />
-
-</div>
-
----
-
-## `06 //` Let's Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-091724?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://binamra-sapkota.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-091724?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://binamrasapkota.com.np)
 [![GitHub](https://img.shields.io/badge/GitHub-091724?style=for-the-badge&logo=github&logoColor=C5D8E5)](https://github.com/Binamra-Sapkota)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-091724?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/binamra-sapkota/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-091724?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/binamra-sapkota)
 [![Instagram](https://img.shields.io/badge/Instagram-091724?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/binamra__sapkota)
 [![Facebook](https://img.shields.io/badge/Facebook-091724?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://facebook.com/binamra01)
 [![Email](https://img.shields.io/badge/Email-091724?style=for-the-badge&logo=gmail&logoColor=67DDF5)](mailto:siddharthasapkota0621@gmail.com)
