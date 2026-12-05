@@ -97,7 +97,7 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 ---
 
-## `04 //` Let's Connect
+## `04` Let's Connect
 
 <div align="center">
 
