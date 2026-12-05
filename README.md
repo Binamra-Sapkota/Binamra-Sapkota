@@ -30,7 +30,7 @@
 
 ---
 
-## `01 //` About Me
+## `01` About Me
 
 Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **Web Developer** from **Chitwan, Nepal 🇳🇵**. I specialize in building immersive 2D & 3D games with **Godot Engine** and crafting fast, responsive, modern web applications with **Next.js**, **React**, and **TypeScript**.
 
@@ -49,7 +49,7 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 ---
 
-## `02 //` Core Specialties
+## `02` Core Specialties
 
 <table>
   <tr>
@@ -66,7 +66,7 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 ---
 
-## `03 //` Tech Stack & Arsenal
+## `03` Tech Stack & Arsenal
 
 <div align="center">
 
@@ -97,24 +97,7 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 ---
 
-## `04 //` Featured Project
-
-<div align="center">
-
-### ⚡ [BINAMRA.GD — Interactive Holographic Portfolio](https://github.com/Binamra-Sapkota/Binamra-Sapkota-Protfolio)
-
-*A minimal sci-fi personal portfolio featuring a real-time Three.js 3D arc reactor boot sequence that projects into a holographic interface, backed by Supabase API routes.*
-
-`Next.js App Router` · `React` · `TypeScript` · `Three.js` · `Framer Motion` · `Tailwind CSS` · `Supabase`
-
-[![Live Demo](https://img.shields.io/badge/Live_Site-binamra--sapkota.vercel.app-38BDF8?style=flat-square&logo=vercel&logoColor=03070C&labelColor=091724)](https://binamra-sapkota.vercel.app)
-[![Repository](https://img.shields.io/badge/Source_Code-GitHub-67DDF5?style=flat-square&logo=github&logoColor=03070C&labelColor=091724)](https://github.com/Binamra-Sapkota/Binamra-Sapkota-Protfolio)
-
-</div>
-
----
-
-## `05 //` Let's Connect
+## `04 //` Let's Connect
 
 <div align="center">
 
