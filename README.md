@@ -3,11 +3,6 @@
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03070C,50:091724,100:16445D&height=210&section=header&text=Binamra%20Sapkota&fontSize=46&fontColor=67DDF5&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%20Web%20Developer%20%7C%20Chitwan%2C%20Nepal&descSize=17&descColor=C5D8E5&descAlignY=60&animation=fadeIn" width="100%" alt="Binamra Sapkota Header Banner" />
 
-<!-- Arc Reactor Core -->
-<a href="https://binamrasapkota.com.np">
-  <img src="https://www.binamrasapkota.com.np/favicon.svg" width="150" height="150" alt="BINAMRA.GD Arc Reactor" />
-</a>
-
 <br />
 
 <!-- Animated Typing Tagline -->
