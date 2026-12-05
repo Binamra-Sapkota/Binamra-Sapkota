@@ -11,7 +11,7 @@
 <br />
 
 <!-- Top Badges -->
-<a href="https://binamra-sapkota.vercel.app">
+<a href="https://binamrasapkota.com.np">
   <img src="https://img.shields.io/badge/Portfolio-BINAMRA.GD-38BDF8?style=for-the-badge&logo=vercel&logoColor=03070C&labelColor=091724" alt="Portfolio" />
 </a>
 <a href="https://github.com/Binamra-Sapkota?tab=followers">
