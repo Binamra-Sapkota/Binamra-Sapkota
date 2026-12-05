@@ -1,7 +1,14 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://cdn-icons-png.flaticon.com/256/9485/9485811.png" width="100%" alt="Binamra Sapkota Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03070C,50:091724,100:16445D&height=210&section=header&text=Binamra%20Sapkota&fontSize=46&fontColor=67DDF5&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%20Web%20Developer%20%7C%20Chitwan%2C%20Nepal&descSize=17&descColor=C5D8E5&descAlignY=60&animation=fadeIn" width="100%" alt="Binamra Sapkota Header Banner" />
+
+<!-- Arc Reactor Core -->
+<a href="https://binamrasapkota.com.np">
+  <img src="./arc-reactor.svg" width="150" height="150" alt="BINAMRA.GD Arc Reactor" />
+</a>
+
+<br />
 
 <!-- Animated Typing Tagline -->
 <a href="https://binamrasapkota.com.np">
@@ -12,7 +19,7 @@
 
 <!-- Top Badges -->
 <a href="https://binamrasapkota.com.np">
-  <img src="https://img.shields.io/badge/Portfolio-BINAMRA.GD-38BDF8?style=for-the-badge&logo=vercel&logoColor=03070C&labelColor=091724" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-BINAMRA.GD-38BDF8?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjdEREY1IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjciIHJ4PSIyIi8%2BPHBhdGggZD0iTTE2IDIxVjVhMiAyIDAgMCAwLTItMmgtNGEyIDIgMCAwIDAtMiAydjE2Ii8%2BPC9zdmc%2B&labelColor=091724" alt="Portfolio" />
 </a>
 <a href="https://github.com/Binamra-Sapkota?tab=followers">
   <img src="https://img.shields.io/github/followers/Binamra-Sapkota?label=Followers&style=for-the-badge&color=67DDF5&labelColor=091724&logo=github&logoColor=C5D8E5" alt="GitHub Followers" />
@@ -101,7 +108,7 @@ Hi, I'm **Binamra Sapkota** (`BINAMRA.GD`), a creative **Game Developer** and **
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-091724?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://binamrasapkota.com.np)
+[![Portfolio](https://img.shields.io/badge/Portfolio-091724?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhCREY4IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjciIHJ4PSIyIi8%2BPHBhdGggZD0iTTE2IDIxVjVhMiAyIDAgMCAwLTItMmgtNGEyIDIgMCAwIDAtMiAydjE2Ii8%2BPC9zdmc%2B)](https://binamrasapkota.com.np)
 [![GitHub](https://img.shields.io/badge/GitHub-091724?style=for-the-badge&logo=github&logoColor=C5D8E5)](https://github.com/Binamra-Sapkota)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-091724?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/binamra-sapkota)
 [![Instagram](https://img.shields.io/badge/Instagram-091724?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/binamra__sapkota)
