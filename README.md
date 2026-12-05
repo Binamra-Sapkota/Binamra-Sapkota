@@ -5,7 +5,7 @@
 
 <!-- Arc Reactor Core -->
 <a href="https://binamrasapkota.com.np">
-  <img src="./arc-reactor.svg" width="150" height="150" alt="BINAMRA.GD Arc Reactor" />
+  <img src="https://www.binamrasapkota.com.np/favicon.svg" width="150" height="150" alt="BINAMRA.GD Arc Reactor" />
 </a>
 
 <br />
